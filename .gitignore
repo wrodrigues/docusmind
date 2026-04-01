@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+TestResults/
+
+## Secrets — NUNCA commite chaves reais
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+secrets.json
+.env
+
+## Docker volumes
+postgres_data/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Riders / IDEs
+.idea/
+.vscode/settings.json
